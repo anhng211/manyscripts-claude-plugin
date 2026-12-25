@@ -1,6 +1,6 @@
 {
   "name": "manyscripts-video-transcripts",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "Extract complete transcripts, captions, and metadata from public social videos.",
   "author": {
     "name": "ManyScripts",
@@ -9,20 +9,37 @@
   },
   "homepage": "https://www.manyscripts.com/mcp",
   "keywords": [
+    "youtube transcript",
+    "instagram transcript",
+    "tiktok transcript",
+    "video transcript",
+    "facebook transcript",
+    "reel transcript",
+    "shorts transcript",
     "transcript",
+    "transcribe",
+    "transcription",
+    "video to text",
+    "twitter transcript",
+    "captions",
+    "subtitles",
     "youtube",
     "tiktok",
     "instagram",
-    "twitter",
+    "reels",
+    "shorts",
     "facebook",
-    "xiaohongshu",
-    "video"
+    "twitter",
+    "linkedin",
+    "threads",
+    "bluesky",
+    "rednote"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "ManyScripts Video Transcripts",
-    "shortDescription": "Transcribe public videos from six platforms.",
-    "longDescription": "Get complete spoken transcripts, creator captions, and useful metadata from public YouTube, TikTok, Instagram Reel, X/Twitter, Facebook, and Xiaohongshu (beta) video links without leaving the conversation.",
+    "shortDescription": "YouTube, TikTok, IG, FB & X",
+    "longDescription": "Get the transcript of a public video without leaving your chat. Paste a link and ManyScripts returns the full spoken transcript, not a summary, in the language of the video. Then summarize it, translate it, find quotes or study the hook in the same conversation.\n\nMade for creators, marketers, students and researchers who work with short videos.\n\nWhat you can ask for\n- The transcript of one video\n- A list of links as one batch, with the results on a ManyScripts page\n- The recent videos of a TikTok or YouTube creator, with links and view counts\n- The most viewed YouTube videos on a topic\n\nWhere it works\nYouTube videos and Shorts, TikTok, Instagram Reels, Facebook, X, Xiaohongshu (RedNote), Bluesky and LinkedIn. It also reads Threads posts, and the slides of Instagram carousels and TikTok photo posts.\n\nWhat comes with a transcript\nThe creator's own caption, plus the title, creator, length, upload date and view counts when the platform shows them.\n\nGood to know\nYou sign in with a ManyScripts account to connect. What you can use depends on that account. ManyScripts can't read private videos, Stories or files you upload.",
     "developerName": "ManyScripts",
     "category": "Productivity",
     "capabilities": [
@@ -32,9 +49,9 @@
     "privacyPolicyURL": "https://www.manyscripts.com/privacy",
     "termsOfServiceURL": "https://www.manyscripts.com/terms",
     "defaultPrompt": [
-      "Get the complete transcript from this public video URL.",
-      "Extract the transcript and creator caption from this video.",
-      "Transcribe this video, then summarize its main points."
+      "Get the transcript of https://www.youtube.com/watch?v=EJXTZ5jpSmk and give me the main points.",
+      "List the 10 most viewed recent videos on NASA's YouTube channel.",
+      "I'll paste some video links. Get the transcripts and compare the hooks."
     ],
     "brandColor": "#111111",
     "composerIcon": "./assets/icon.png",

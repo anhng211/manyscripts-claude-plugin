@@ -10,10 +10,10 @@ requirements.
 ## What it provides
 
 - Remote MCP server: `https://www.manyscripts.com/api/mcp`
-- Tool: `extractTranscript`
-- Sources: public YouTube, TikTok, Instagram Reel, X/Twitter, Facebook, and Xiaohongshu (beta) video URLs
+- Tools: `extractTranscript`, `startBulkTranscriptJob`, `listCreatorVideos`, `searchYouTubeVideos` (Pro and Studio)
+- Sources: public TikTok, YouTube, Instagram, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn (beta) video URLs, and Threads post URLs
 - Results: complete spoken transcript, creator caption, and available metadata
-- Authentication: ManyScripts OAuth (signed-in Free and Pro accounts)
+- Authentication: ManyScripts OAuth (signed-in Free, Pro and Studio accounts)
 
 ## Install
 

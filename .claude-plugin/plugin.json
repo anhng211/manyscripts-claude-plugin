@@ -1,7 +1,7 @@
 {
   "name": "manyscripts-video-transcripts",
-  "version": "1.0.0",
-  "description": "Extract complete transcripts, captions, and metadata from public YouTube, TikTok, Instagram Reel, X/Twitter, Facebook, and Xiaohongshu (beta) videos.",
+  "version": "1.1.1",
+  "description": "Extract complete transcripts, captions, and metadata from public TikTok, YouTube, Instagram, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn videos, and the text of Threads posts. Also lists a TikTok or YouTube creator's videos, finds YouTube videos on a topic, and runs a list of links as one batch.",
   "author": {
     "name": "ManyScripts",
     "email": "hello@manyscripts.com",
@@ -11,12 +11,30 @@
   "privacyPolicyUrl": "https://www.manyscripts.com/privacy",
   "license": "Proprietary",
   "keywords": [
+    "youtube transcript",
+    "instagram transcript",
+    "tiktok transcript",
+    "video transcript",
+    "facebook transcript",
+    "reel transcript",
+    "shorts transcript",
     "transcript",
+    "transcribe",
+    "transcription",
+    "video to text",
+    "twitter transcript",
+    "captions",
+    "subtitles",
     "youtube",
     "tiktok",
     "instagram",
-    "twitter",
+    "reels",
+    "shorts",
     "facebook",
-    "video"
+    "twitter",
+    "linkedin",
+    "threads",
+    "bluesky",
+    "rednote"
   ]
 }
